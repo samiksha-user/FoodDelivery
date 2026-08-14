@@ -1,0 +1,38 @@
+.header{
+    height:34vw;
+    margin:30px auto 10px;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    border-radius:24px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 20px 45px rgba(255,99,71,0.16);
+    animation:fadeIn 1.5s;
+    transition:transform 0.4s, box-shadow 0.4s;
+}
+.header:hover{
+    transform:translateY(-3px);
+    box-shadow:0 26px 55px rgba(255,99,71,0.22);
+}
+.header-order-btn{
+    position:absolute;
+    left:5.2%;
+    top:79.5%;
+    width:19.8%;
+    height:15.2%;
+    background:transparent;
+    border:none;
+    border-radius:50px;
+    color:transparent;
+    font-size:0;
+    cursor:pointer;
+    transition:background-color 0.2s;
+}
+.header-order-btn:hover{
+    background-color:rgba(0,0,0,0.08);
+}
+.header-order-btn:focus-visible{
+    outline:3px solid #1a1a1a;
+    outline-offset:2px;
+}
